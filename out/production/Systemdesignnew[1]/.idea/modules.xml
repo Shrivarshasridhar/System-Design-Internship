@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="ProjectModuleManager">
+    <modules>
+      <module fileurl="file://$PROJECT_DIR$/Systemdesignnew/LLD/SolidPrinciples/LISKOV_SUBSITUTION/LISKOV_SUBSITUTION.iml" filepath="$PROJECT_DIR$/Systemdesignnew/LLD/SolidPrinciples/LISKOV_SUBSITUTION/LISKOV_SUBSITUTION.iml" />
+      <module fileurl="file://$PROJECT_DIR$/Systemdesignnew/LLD/SolidPrinciples/OPENCLOSE_PRINICPLE/OPENCLOSE_PRINICPLE.iml" filepath="$PROJECT_DIR$/Systemdesignnew/LLD/SolidPrinciples/OPENCLOSE_PRINICPLE/OPENCLOSE_PRINICPLE.iml" />
+      <module fileurl="file://$PROJECT_DIR$/Systemdesignnew/LLD/SolidPrinciples/SINGLERESPONSIBILITY/SINGLERESPONSIBILITY.iml" filepath="$PROJECT_DIR$/Systemdesignnew/LLD/SolidPrinciples/SINGLERESPONSIBILITY/SINGLERESPONSIBILITY.iml" />
+      <module fileurl="file://$PROJECT_DIR$/Systemdesignnew[1].iml" filepath="$PROJECT_DIR$/Systemdesignnew[1].iml" />
+    </modules>
+  </component>
+</project>
